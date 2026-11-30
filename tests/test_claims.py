@@ -4,13 +4,13 @@ from datetime import timedelta
 from pathlib import Path
 
 import pytest
-from tests.conftest import T0, make_idea
-from tests.test_prior_art import ScriptedHttpClient, _empty_sources
 
 from bering.claims import ClaimError, claim_idea, is_eligible_for_sale, list_for_sale
 from bering.models import IdeaStatus, PriorArtClass
 from bering.prior_art import PriorArtChecker
 from bering.store import Store
+from tests.conftest import T0, make_idea
+from tests.test_prior_art import ScriptedHttpClient, _empty_sources
 
 
 def _mark_unclaimed(store: Store, idea_id: str) -> None:

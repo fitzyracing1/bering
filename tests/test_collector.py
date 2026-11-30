@@ -3,7 +3,6 @@ from __future__ import annotations
 from pathlib import Path
 
 import pytest
-from tests.conftest import T0, make_idea
 
 from bering.collector import (
     ProvenanceError,
@@ -14,6 +13,7 @@ from bering.collector import (
 from bering.generator import OfflineStubGenerator
 from bering.models import IdeaStatus, Provenance
 from bering.store import DuplicateIdeaError, Store
+from tests.conftest import T0, make_idea
 
 
 def test_parse_rejects_missing_provenance() -> None:

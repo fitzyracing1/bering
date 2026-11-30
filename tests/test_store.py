@@ -1,8 +1,7 @@
 from __future__ import annotations
 
-from tests.conftest import T0, make_idea
-
 from bering.store import Store
+from tests.conftest import T0, make_idea
 
 
 def test_audit_log_is_append_only(store: Store) -> None:

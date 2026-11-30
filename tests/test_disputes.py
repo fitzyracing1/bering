@@ -3,8 +3,6 @@ from __future__ import annotations
 from datetime import timedelta
 
 import pytest
-from tests.conftest import T0, make_idea
-from tests.test_prior_art import ScriptedHttpClient, _empty_sources
 
 from bering.claims import claim_idea, list_for_sale
 from bering.disputes import DisputeError, file_dispute, resolve_disputes
@@ -12,6 +10,8 @@ from bering.export import ideas_for_export
 from bering.models import DisputeResolution, DisputeStatus, IdeaStatus
 from bering.prior_art import PriorArtChecker
 from bering.store import Store
+from tests.conftest import T0, make_idea
+from tests.test_prior_art import ScriptedHttpClient, _empty_sources
 
 
 def _claimed(store: Store, title: str = "Disputed idea one") -> str:
