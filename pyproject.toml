@@ -1,0 +1,47 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bering"
+version = "0.1.0"
+description = "Collect unclaimed project ideas, check prior art, and list them for sale after a claim window."
+readme = "README.md"
+license = { file = "LICENSE" }
+authors = [{ name = "Joshua Almeida" }]
+requires-python = ">=3.11"
+dependencies = [
+    "pyyaml>=6.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+    "ruff>=0.6",
+]
+
+[project.scripts]
+bering = "bering.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/fitzyracing1/bering"
+Repository = "https://github.com/fitzyracing1/bering"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+pythonpath = ["."]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+src = ["src", "tests"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "W"]
+
+[tool.ruff.format]
+quote-style = "double"
