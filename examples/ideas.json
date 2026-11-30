@@ -1,0 +1,17 @@
+[
+  {
+    "title": "Library hold-shelf overflow map",
+    "description": "A floor map that shows which hold shelves are full so staff can park overflow nearby.",
+    "keywords": ["library", "holds", "operations"],
+    "provenance": "bering-generated",
+    "generator": "example"
+  },
+  {
+    "title": "Community fridge temperature log",
+    "description": "A shared log for community-fridge temperature checks and a checklist when a reading is out of range.",
+    "keywords": ["food", "community", "safety"],
+    "provenance": "opt-in-assigned",
+    "consent_assigned": true,
+    "submitter": "Jordan"
+  }
+]

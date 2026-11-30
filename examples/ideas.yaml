@@ -1,0 +1,14 @@
+ideas:
+  - title: Rain-barrel overflow alert for a block
+    description: >
+      A simple alert that tells a block when one household rain barrel is about
+      to overflow so neighbors can share the runoff.
+    keywords: [water, reuse, neighborhood]
+    provenance: bering-generated
+    generator: example
+  - title: Repair-cafe parts pledge board
+    description: A pledge board for spare parts that repair-cafe volunteers can borrow for a sitting.
+    keywords: [repair, volunteer, parts]
+    provenance: opt-in-assigned
+    consent_assigned: true
+    submitter: Sam
